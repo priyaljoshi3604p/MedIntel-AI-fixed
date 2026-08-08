@@ -1,0 +1,8 @@
+Guideline: Normal Adult Vital Sign Reference Ranges
+Temperature: 36.1-37.8C (97-100F).
+Heart rate: 60-100 beats per minute at rest.
+Respiratory rate: 12-20 breaths per minute.
+Oxygen saturation (SpO2): 95-100%.
+Blood pressure: roughly below 120/80 mmHg for a normal reading.
+Values outside these ranges are not automatically dangerous but should be
+interpreted alongside the patient's baseline, symptoms, and history.

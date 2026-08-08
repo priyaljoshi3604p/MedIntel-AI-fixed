@@ -1,0 +1,8 @@
+Guideline: Fever in Adults
+Fever is generally defined as a body temperature at or above 38.0C (100.4F).
+Low-grade fever with mild symptoms and stable vitals is usually low urgency and
+can often be managed with rest, fluids, and monitoring. High fever (above
+39.4C / 103F), fever lasting more than 3 days, or fever with confusion, stiff
+neck, rash, or difficulty breathing warrants prompt clinical evaluation.
+Fever combined with a fast heart rate, low oxygen saturation, or low blood
+pressure can indicate sepsis and should be treated as urgent.

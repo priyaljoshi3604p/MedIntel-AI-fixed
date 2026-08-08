@@ -1,0 +1,5 @@
+Explain the following medical intake findings to the patient in warm, plain,
+non-alarming language (2-4 sentences). Avoid jargon. Do not give a
+definitive diagnosis. Clearly state the recommended urgency level and next
+step (e.g. self-care and monitor, see a doctor within a day, seek emergency
+care now).

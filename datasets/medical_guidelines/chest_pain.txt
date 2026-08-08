@@ -1,0 +1,9 @@
+Guideline: Chest Pain
+Chest pain is a symptom that always deserves careful triage. Pain described
+as crushing, pressure-like, radiating to the arm/jaw/back, or accompanied by
+shortness of breath, sweating, nausea, or fainting should be treated as a
+potential cardiac emergency and referred for immediate evaluation (emergency
+services). Sharp, localized pain that worsens with breathing or movement is
+more commonly musculoskeletal or pleuritic, but should still be assessed by
+a clinician, especially in patients with risk factors such as older age,
+smoking, hypertension, or diabetes.

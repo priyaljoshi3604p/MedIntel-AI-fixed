@@ -1,0 +1,7 @@
+Guideline: Blood Pressure
+Normal blood pressure is roughly below 120/80 mmHg. Elevated is 120-129
+systolic with diastolic below 80. Stage 1 hypertension is roughly 130-139/80-89.
+Stage 2 hypertension is 140/90 or higher. A hypertensive crisis (180/120 or
+higher), especially with headache, vision changes, chest pain, or shortness
+of breath, is a medical emergency. Low blood pressure (below 90/60) with
+dizziness, fainting, or confusion also warrants prompt evaluation.

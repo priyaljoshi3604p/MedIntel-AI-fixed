@@ -1,0 +1,8 @@
+Guideline: General Triage Principles
+Triage prioritizes patients by urgency rather than arrival order. Emergency:
+signs of immediate life threat (airway, breathing, circulation compromise,
+severe bleeding, altered consciousness). High: serious symptoms that need
+prompt evaluation but are not immediately life-threatening. Medium: symptoms
+that need timely evaluation, typically within a day. Low: minor or chronic
+symptoms manageable with routine or self-care, with safety-netting advice to
+seek care if symptoms worsen.
